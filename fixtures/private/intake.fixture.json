@@ -1,0 +1,10 @@
+{
+  "_fixture": "SYNTHETIC_ONLY_NO_PERSONAL_DATA",
+  "intakeId": "CA-INT-000001",
+  "matterId": null,
+  "privacyClass": "confidential",
+  "consentVersion": "prototype-v0",
+  "createdAt": "2026-07-16T00:00:00Z",
+  "payloadReference": "synthetic://disabled-intake/no-payload",
+  "publicExportAllowed": false
+}

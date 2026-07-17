@@ -1,0 +1,19 @@
+{
+  "projectStatus": ["WORKING", "COUNSEL_REVIEW", "APPROVED", "RETIRED"],
+  "matterStatus": [
+    "tip_received", "preliminary_research", "awaiting_legal_review", "counsel_reviewing",
+    "conflicts_check_pending", "investigation", "administrative_notice_required",
+    "exhaustion_pending", "pre_filing", "filed", "awaiting_service",
+    "motion_to_dismiss_pending", "motion_to_dismiss_decided", "class_certification_requested",
+    "proposed_class_only", "class_certified", "certification_denied", "discovery",
+    "summary_judgment", "trial", "judgment_entered", "appeal", "settlement_proposed",
+    "settlement_approval_pending", "settlement_approved", "dismissed_with_prejudice",
+    "dismissed_without_prejudice", "withdrawn", "closed", "monitoring_only"
+  ],
+  "evidenceStatus": ["alleged", "reported", "documented", "admitted", "stipulated", "found_by_court", "held_as_law", "disputed", "unverified", "corrected"],
+  "privacyClass": ["public", "internal", "restricted", "confidential", "sealed_or_embargoed"],
+  "actType": ["follow", "share", "inform", "seek_review", "stand", "support"],
+  "actAvailability": ["unavailable", "preview_only", "open", "paused", "closed"],
+  "participationStatus": ["closed", "follow_only", "accepting_information", "screening_by_counsel", "official_notice_only", "pledge_interest_only", "approved_partner_only"],
+  "sourceRelationship": ["primary_record", "official_explanatory_record", "secondary_reporting", "commentary"]
+}

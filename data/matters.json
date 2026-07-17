@@ -1,0 +1,160 @@
+[
+  {
+    "id": "CA-MAT-0001",
+    "slug": "brown-v-board",
+    "title": "Public-school segregation challenge",
+    "eyebrow": "Historical class-action demonstration",
+    "summary": "The Supreme Court held that state-mandated racial segregation in public schools denied equal protection under the Fourteenth Amendment.",
+    "publicSignificance": "Brown demonstrates a class-based challenge to government institutions in which directly affected children, through representatives, sought injunctive relief from an unconstitutional public-school system.",
+    "entity": "State and local public-school authorities",
+    "jurisdiction": "Supreme Court of the United States",
+    "docket": "Brown v. Board of Education, 347 U.S. 483 (1954); No. 1, October Term 1954",
+    "legalPath": "Equal protection · class action · injunctive relief",
+    "pathwayKey": "class-action",
+    "status": "Closed historical record",
+    "statusTone": "closed",
+    "classStatusShort": "Class action; merits decided",
+    "classStatus": "The Supreme Court expressly described the consolidated matters as class actions. This historical label does not make any Act available and does not describe a currently administered class.",
+    "participationShort": "Archive only",
+    "participation": "No Act, screening, pledge, or donation pathway is open. This file is an educational demonstration based on official records.",
+    "standingTheory": "The plaintiffs were children denied admission to public schools on a nonsegregated basis, acting through legal representatives; the alleged unequal treatment was direct and personal.",
+    "relief": "The Court reversed the adverse judgments and remanded. The 1955 judgment directed proceedings and decrees consistent with admission to public schools on a nondiscriminatory basis.",
+    "deadlines": "No current deadline is displayed; this is a closed historical demonstration.",
+    "fundingStatus": "No campaign. Funding and pledge actions are closed.",
+    "barriers": [
+      "The 1954 decision reserved the formulation of remedies for further argument.",
+      "Implementation varied across jurisdictions and involved substantial resistance.",
+      "Historical procedural terminology should not be mapped mechanically onto current Rule 23 practice."
+    ],
+    "defenses": [
+      "The lower courts generally relied on the then-governing separate-but-equal doctrine; the Supreme Court rejected that doctrine in public education.",
+      "The 1954 decision did not itself resolve every implementation question, and the Court requested further argument on remedies."
+    ],
+    "recordLabels": ["Held as a matter of law", "Class action", "Judgment entered", "Closed"],
+    "events": [
+      {
+        "date": "February 1951",
+        "label": "Action filed",
+        "description": "The Topeka action was filed on behalf of children challenging racially segregated public schools.",
+        "status": "documented"
+      },
+      {
+        "date": "May 17, 1954",
+        "label": "Merits decision",
+        "description": "The Supreme Court unanimously held that state-mandated public-school segregation violated equal protection.",
+        "status": "held"
+      },
+      {
+        "date": "May 31, 1955",
+        "label": "Remedial judgment",
+        "description": "The Court remanded for implementation through appropriate orders and decrees.",
+        "status": "procedural"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Brown v. Board of Education (1954)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+        "relationship": "primary record",
+        "retrieved": "2026-07-16"
+      },
+      {
+        "title": "Judgment, Brown v. Board of Education",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/exhibits/documented-rights/exhibit/section5/detail/brown-judgment-transcript.html",
+        "relationship": "primary record",
+        "retrieved": "2026-07-16"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-07-16",
+        "actorRole": "Prototype editorial review",
+        "event": "Demonstration record created",
+        "note": "Official National Archives opinion and judgment records added; participation held closed."
+      }
+    ],
+    "reviewedBy": "Prototype editorial review — not counsel",
+    "reviewedOn": "2026-07-16"
+  },
+  {
+    "id": "CA-MAT-0002",
+    "slug": "los-angeles-v-lyons",
+    "title": "Prospective-relief standing barrier",
+    "eyebrow": "Historical civil-rights demonstration",
+    "summary": "The Supreme Court held that a plaintiff who alleged a past police chokehold had not shown the real and immediate future threat required for federal injunctive relief.",
+    "publicSignificance": "Lyons demonstrates why documented past harm does not necessarily establish standing for every requested remedy, even when a government policy is challenged.",
+    "entity": "City of Los Angeles and police officers",
+    "jurisdiction": "Supreme Court of the United States",
+    "docket": "City of Los Angeles v. Lyons, 461 U.S. 95 (1983); No. 81-1064",
+    "legalPath": "42 U.S.C. §1983 · civil rights · prospective injunction",
+    "pathwayKey": "civil-rights",
+    "status": "Injunction reversed",
+    "statusTone": "barrier",
+    "classStatusShort": "No certified class shown here",
+    "classStatus": "This demonstration concerns Supreme Court review of the request for injunctive relief. It must not be described as a certified class action.",
+    "participationShort": "Archive only",
+    "participation": "No Act or funding pathway is open. The damages counts and the request for prospective relief had distinct procedural treatment; this file does not offer case-specific instructions.",
+    "standingTheory": "The plaintiff alleged direct past injury, but the Supreme Court concluded that he had not established a sufficient likelihood that he personally would again face the challenged conduct for purposes of prospective injunctive relief.",
+    "relief": "The Supreme Court reversed the appellate judgment concerning the preliminary injunction. The opinion emphasized that the pending damages theory did not itself supply standing for prospective relief.",
+    "deadlines": "No current deadline is displayed; this is a closed Supreme Court demonstration.",
+    "fundingStatus": "No campaign. Funding and pledge actions are closed.",
+    "barriers": [
+      "Standing must be established for the form of relief requested.",
+      "A past injury did not, on this record, establish a real and immediate threat of recurrence to the plaintiff.",
+      "The Supreme Court matter did not resolve every claim originally pleaded in the district court."
+    ],
+    "defenses": [
+      "The City challenged federal jurisdiction over prospective relief, arguing that the plaintiff could not show a sufficient likelihood of future injury.",
+      "The Court rejected mootness but agreed that the standing requirements for injunctive relief were not satisfied."
+    ],
+    "recordLabels": ["Allegations in complaint", "Procedural finding", "Standing barrier", "Closed appellate record"],
+    "events": [
+      {
+        "date": "February 7, 1977",
+        "label": "Complaint filed",
+        "description": "The plaintiff filed claims for damages, declaratory relief, and an injunction arising from an alleged 1976 police chokehold.",
+        "status": "alleged"
+      },
+      {
+        "date": "1981",
+        "label": "Preliminary injunction affirmed",
+        "description": "The court of appeals affirmed a preliminary injunction restricting use of the challenged holds.",
+        "status": "procedural"
+      },
+      {
+        "date": "April 20, 1983",
+        "label": "Supreme Court decision",
+        "description": "The Supreme Court reversed, concluding that federal courts lacked jurisdiction over the claim for injunctive relief.",
+        "status": "held"
+      }
+    ],
+    "sources": [
+      {
+        "title": "City of Los Angeles v. Lyons, 461 U.S. 95",
+        "publisher": "U.S. Government Publishing Office",
+        "url": "https://www.govinfo.gov/app/details/USREPORTS-461/USREPORTS-461-95/context",
+        "relationship": "primary record",
+        "retrieved": "2026-07-16"
+      },
+      {
+        "title": "Actual or Imminent Injury",
+        "publisher": "Constitution Annotated, Congress.gov",
+        "url": "https://constitution.congress.gov/browse/essay/artIII-S2-C1-6-4-4/ALDE_00012999/",
+        "relationship": "official explanatory record",
+        "retrieved": "2026-07-16"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-07-16",
+        "actorRole": "Prototype editorial review",
+        "event": "Demonstration record created",
+        "note": "Official U.S. Reports record and Congress.gov standing explanation added; participation held closed."
+      }
+    ],
+    "reviewedBy": "Prototype editorial review — not counsel",
+    "reviewedOn": "2026-07-16"
+  }
+]

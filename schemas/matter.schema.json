@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://classact.local/schemas/matter.schema.json",
+  "title": "Class Act public matter",
+  "type": "object",
+  "required": ["id", "slug", "title", "summary", "jurisdiction", "status", "participation", "fundingStatus", "defenses", "sources", "revisions", "reviewedBy", "reviewedOn"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^CA-MAT-[0-9]{4,}$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 8 },
+    "summary": { "type": "string", "minLength": 40 },
+    "jurisdiction": { "type": "string", "minLength": 3 },
+    "status": { "type": "string", "minLength": 3 },
+    "participation": { "type": "string", "minLength": 20 },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "publisher", "url", "relationship", "retrieved"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "retrieved": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "reviewedOn": { "type": "string", "format": "date" }
+  }
+}

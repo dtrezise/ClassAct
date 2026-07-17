@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://classact.local/schemas/private-intake.schema.json",
+  "title": "Class Act confidential intake envelope",
+  "description": "Design contract only. This public repository must never contain real instances.",
+  "type": "object",
+  "required": ["intakeId", "matterId", "privacyClass", "consentVersion", "createdAt", "payloadReference"],
+  "properties": {
+    "intakeId": { "type": "string", "pattern": "^CA-INT-[0-9]{6,}$" },
+    "matterId": { "type": ["string", "null"] },
+    "privacyClass": { "const": "confidential" },
+    "consentVersion": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "payloadReference": {
+      "type": "string",
+      "description": "Opaque reference to a separately secured encrypted store; never the submission body."
+    },
+    "publicExportAllowed": { "const": false }
+  },
+  "additionalProperties": false
+}
